@@ -1,0 +1,45 @@
+{
+  "query": "Elgin_Baylor_0001",
+  "neighbors": [
+    {
+      "name": "Robert_Korzeniowski_0001",
+      "distance": 5.532719135284424
+    },
+    {
+      "name": "Martha_Beatriz_Roque_0001",
+      "distance": 6.00405216217041
+    },
+    {
+      "name": "John_Allen_Muhammad_0007",
+      "distance": 6.081638813018799
+    },
+    {
+      "name": "Mohammad_Khatami_0002",
+      "distance": 6.092820167541504
+    },
+    {
+      "name": "Kofi_Annan_0010",
+      "distance": 6.260231018066406
+    },
+    {
+      "name": "Junichiro_Koizumi_0030",
+      "distance": 6.277054786682129
+    },
+    {
+      "name": "Erin_Runnion_0001",
+      "distance": 6.285045146942139
+    },
+    {
+      "name": "Hamza_Atiya_Muhsen_0001",
+      "distance": 6.420639514923096
+    },
+    {
+      "name": "Kobe_Bryant_0002",
+      "distance": 6.4348297119140625
+    },
+    {
+      "name": "George_Roy_Hill_0002",
+      "distance": 6.513984203338623
+    }
+  ]
+}

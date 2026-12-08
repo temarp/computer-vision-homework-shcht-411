@@ -1,0 +1,38 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 220.63330296075995,
+    "train_reconstruction_bce": 204.49057820490057,
+    "train_kl": 16.142725685960595,
+    "val_loss": 134.64600055236815,
+    "val_reconstruction_bce": 113.18265600585937,
+    "val_kl": 21.46334454650879
+  },
+  {
+    "epoch": 2,
+    "train_loss": 130.5573347034801,
+    "train_reconstruction_bce": 107.35285169788708,
+    "train_kl": 23.204483017245206,
+    "val_loss": 117.70822887878418,
+    "val_reconstruction_bce": 93.64958446044922,
+    "val_kl": 24.05864441833496
+  },
+  {
+    "epoch": 3,
+    "train_loss": 122.12907570356889,
+    "train_reconstruction_bce": 98.19452502441406,
+    "train_kl": 23.934550778198243,
+    "val_loss": 112.54277688598633,
+    "val_reconstruction_bce": 88.77426951904297,
+    "val_kl": 23.76850736694336
+  },
+  {
+    "epoch": 4,
+    "train_loss": 118.26062121360086,
+    "train_reconstruction_bce": 94.00742166082209,
+    "train_kl": 24.25319950977672,
+    "val_loss": 109.34906726684571,
+    "val_reconstruction_bce": 85.20902313232422,
+    "val_kl": 24.140044134521485
+  }
+]

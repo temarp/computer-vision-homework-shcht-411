@@ -1,0 +1,7 @@
+{
+  "best_epoch": 5,
+  "test_noisy_mse": 0.08298723785965531,
+  "test_denoised_mse": 0.009742477977717365,
+  "test_noisy_psnr_db": 10.809886901936148,
+  "test_denoised_psnr_db": 20.113305672305902
+}

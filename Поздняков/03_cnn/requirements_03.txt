@@ -1,0 +1,6 @@
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+matplotlib>=3.8
+Pillow>=9.1
+# Optional when CIFAR-10 is stored as Parquet: pyarrow>=14
